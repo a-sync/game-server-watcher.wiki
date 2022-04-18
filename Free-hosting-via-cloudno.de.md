@@ -39,7 +39,7 @@ _**Protip:** Use the dot (.) key to open your code in github.dev web-based edito
 
 1. switch to the `cloud` branch of your fork (`git checkout -b cloud`)  
    ![branch selector](https://user-images.githubusercontent.com/14183614/163846288-c34fda15-508e-433f-a280-3758d176e13c.png)
-1. edit config/default.config.json and save it
+1. edit `./config/default.config.json` file and save it
 1. commit and push your changes (`git add . && git commit -m :shipit: && git push origin cloud`)
 
 _You can also just use the edit this file (pencil icon) button to make changes to the default config file, just make sure to switch to the `cloud` branch to have it automatically deployed!_  
