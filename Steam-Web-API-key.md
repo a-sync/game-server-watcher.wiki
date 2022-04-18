@@ -1,4 +1,4 @@
-# How get it
+# How to get it
 You need a steam account to acquire one.
 Go to https://steamcommunity.com/dev/apikey to request or revoke your key.
 
