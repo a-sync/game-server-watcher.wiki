@@ -17,3 +17,4 @@ Set your token as the value of `DISCORD_BOT_TOKEN` env var to enable discord bot
 # Configuration options
 Set the `discord.channelIds` property for each game server with a list of discord channel IDs where the discord bot should post and update the server status message.
 
+The simplest way to get a discord channel ID is to enable developer mode in settings, then right clicking on the channel name will give you the _Copy ID_ option.
