@@ -1,12 +1,12 @@
 You can fork (copy) this repo on github, and automatically deploy your configuration or other changes as a cloud service.
 
-# Part 1: create and setup cloudno.de repo
+# Part 1: create and setup https://cloudno.de/ repo
 1. register account
 1. create app: https://cloudno.de/myapps?new (make sure to set the latest node.js version and leave server.js as entry point)
 1. provision app
 1. copy https git URL from app
 1. go to profile and save your token (https://cloudno.de/account --> API tokens)
-1. add username and token as authentication to the URL like this: https://username:secrettoken@git.cloudno.de/git/username/xyz; save it for later use on (github)
+1. add username and token as authentication to the URL like this: `https://username:secrettoken@git.cloudno.de/git/username/xyz`; save it for later use on (github)
 1. go to application --> manage --> environment
 1. set DATA_PATH=/mnt/ in cloud app env
 1. go to the forked repo on github: settings --> secrets --> actions and setup CLOUDNODE_REPO_URL secret with the full URL
