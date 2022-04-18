@@ -35,6 +35,6 @@ _**Protip:** Use the dot (.) key to open your code in github.dev web-based edito
 1. edit config/default.config.json and save it
 1. commit and push your changes (`git add . && git commit -m :shipit: && git push origin cloud`)
 
-_You can also just use the edit this file button to make changes to the default config file, just make sure to switch to the cloud branch to have it automatically deployed!_
+_You can also just use the edit this file button to make changes to the default config file, just make sure to switch to the `cloud` branch to have it automatically deployed!_
 
 Commiting your changes and pushing your commits to github on the `cloud` branch will trigger github actions to push your files to cloudno.de and restart the service.
