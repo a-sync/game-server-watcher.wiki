@@ -10,7 +10,7 @@ You can fork (copy) this repo on github, and automatically deploy your configura
    (make sure to set the latest node.js version and leave server.js as entry point)
 1. provision app
 
-# Setup environemntal variables for your application
+# Setup enviroemental variables for your application
 1. go to _[Application](https://cloudno.de/myapps) > Manage > Environment_
 1. set `DATA_PATH` with value `/mnt/` in cloud app env
 
