@@ -2,17 +2,22 @@ You can fork (copy) this repo on github, and automatically deploy your configura
 
 # Create and setup github repo
 1. click the [fork button](https://github.com/a-sync/game-server-watcher/fork) to create your own copy of game-server-watcher
+   ![fork button](https://user-images.githubusercontent.com/14183614/163845110-51830bd1-2ff7-4b21-b2d4-2fe6097268cc.png)
+
 1. go to the repo _Settings > Actions > General_: allow all actions (if no confirmation comes up, disable then re-enable all actions)
 
 # Create your free cloudno.de account
-1. register account at https://cloudno.de/signup/basic
+1. register account at https://cloudno.de/signup/basic  
+   ![free basic](https://user-images.githubusercontent.com/14183614/163844532-42379ba8-aa6d-4d0e-b95a-b79e7510f5ca.png)
 1. create a new app: https://cloudno.de/myapps?new  
-   (make sure to set the latest node.js version and leave server.js as entry point)
-1. provision app
+   _(make sure to set the latest node.js version and leave server.js as entry point)_
+1. fill out all the details then click on **Provision app**
 
 # Setup environmental variables for your application
 1. go to _[Application](https://cloudno.de/myapps) > Manage > Environment_
-1. set `DATA_PATH` with value `/mnt/` in cloud app env
+1. create `DATA_PATH` env var with value `/mnt/` in cloud app env  
+   ![new env var](https://user-images.githubusercontent.com/14183614/163844856-64355103-72ff-44b4-a81a-a8fb74496594.png)
+
 
 Check the [default.env](https://github.com/a-sync/game-server-watcher/blob/master/default.env) file for all available options.  
 
