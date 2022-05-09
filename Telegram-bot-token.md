@@ -3,7 +3,7 @@ You need a telegram account to acquire one.
 1. talk to [@BotFather](https://telegram.me/BotFather)
 1. use `/newbot` and follow the instructions
 1. at the end of the process you should see the token  
-   ![botfather](https://user-images.githubusercontent.com/14183614/167426061-5b7cdff9-5424-4ef8-b476-f862cf6040fb.png)
+![botfather](https://user-images.githubusercontent.com/14183614/167426061-5b7cdff9-5424-4ef8-b476-f862cf6040fb.png)
 
 You can use `/revoke` when talking to \@BotFather to invalidate your token at anytime.
 
