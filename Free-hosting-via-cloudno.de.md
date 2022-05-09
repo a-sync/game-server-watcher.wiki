@@ -1,4 +1,4 @@
-You can fork (copy) this repo on github, and automatically deploy your configuration or other changes as a cloud service.
+You can fork (copy) this repo on github, and automatically deploy updates or other changes as a cloud service.
 
 # Create and setup github repo
 1. click the [fork button](https://github.com/a-sync/game-server-watcher/fork) to create your own copy of game-server-watcher  
@@ -34,17 +34,14 @@ Refer to the wiki on how to get tokens for:
    ![secrets - actions](https://user-images.githubusercontent.com/14183614/163845816-4eab4923-4b64-4687-ae2d-9df5986ae4d6.png)  
    ![new secret](https://user-images.githubusercontent.com/14183614/163845971-db814b3c-141a-4df6-8838-7bebbb9dcc70.png)
 
-# Edit cloud branch, configure and deploy the service
-_**Protip:** Use the dot (.) key to open your code in github.dev web-based editor when browsing github!_
+# Deploying the service
+## Manually
+1. go to the forked repo on github: _Actions > Workflows_ and select _☁️ Deploy to the cloud_
+1. use the _Run workflow_ panel on the right to deploy the selected branch on demand
+![run workflow](https://user-images.githubusercontent.com/14183614/167429909-21060f7c-2570-421e-affb-583719360f24.png)
 
-1. switch to the `cloud` branch of your fork (`git checkout -b cloud`)  
-   ![branch selector](https://user-images.githubusercontent.com/14183614/163846288-c34fda15-508e-433f-a280-3758d176e13c.png)
-1. edit `./config/default.config.json` file and save it
-1. commit and push your changes (`git add . && git commit -m :shipit: && git push origin cloud`)
-
-_You can also just use the edit this file (pencil icon) button to make changes to the default config file, just make sure to switch to the `cloud` branch to have it automatically deployed!_  
-![pencil icon](https://user-images.githubusercontent.com/14183614/163846561-90bf4d6e-cf26-4f9f-90de-631577994e55.png)
-
-Commiting your changes and pushing your commits to github on the `cloud` branch will trigger github actions to push your files to cloudno.de and restart the service.  
+## Continuous deployment
+Pushing commits to github on the `cloud` branch will trigger github actions to push your files to cloudno.de and restart the service.  
 ![gh action pending](https://user-images.githubusercontent.com/14183614/163845719-43e318dc-4640-493f-944f-0cd5523c81bf.png)
 
+_**Protip:** Use the dot (.) key to open your code in github.dev web-based editor when browsing github!_
