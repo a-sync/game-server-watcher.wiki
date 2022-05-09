@@ -16,6 +16,6 @@ You need a discord account to acquire one.
 # Environmental variables
 Set your token as the value of the `DISCORD_BOT_TOKEN` env var to enable discord bot features.
 
-# GSW control panel options
+# GSW Control Panel options
 Each server can have multiple channels to post and update the server status message to. The channels are identified by the channel ID.  
 The simplest way to get a discord channel ID is to enable developer mode in settings, then right clicking on the channel name will give you the _Copy ID_ option.
