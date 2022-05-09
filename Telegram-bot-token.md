@@ -10,7 +10,7 @@ You can use `/revoke` when talking to \@BotFather to invalidate your token at an
 # Environmental variables
 Set your token as the value of the `TELEGRAM_BOT_TOKEN` env var to enable telegram bot features.
 
-# GSW control panel options
+# GSW Control Panel options
 Each server can have multiple chats to post and update the server status message to. The chats are identified by the chat ID.  
 
 The simplest way to get a telegram chat ID is to invite [@getidsbot](https://telegram.me/getidsbot) and use `/start` to make it post (among other data) the chat ID.
