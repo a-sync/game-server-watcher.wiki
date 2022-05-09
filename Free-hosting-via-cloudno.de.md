@@ -15,6 +15,7 @@ You can fork (copy) this repo on github, and automatically deploy updates or oth
 
 # Setup environmental variables for your application
 1. go to _[Application](https://cloudno.de/myapps) > Manage > Environment_
+1. create `SECRET` env var with a unique value in cloud app env to enable **GSW Control Panel**
 1. create `DATA_PATH` env var with value `/mnt/` in cloud app env  
    ![new env var](https://user-images.githubusercontent.com/14183614/163844856-64355103-72ff-44b4-a81a-a8fb74496594.png)
 
@@ -45,3 +46,6 @@ Pushing commits to github on the `cloud` branch will trigger github actions to p
 ![gh action pending](https://user-images.githubusercontent.com/14183614/163845719-43e318dc-4640-493f-944f-0cd5523c81bf.png)
 
 _**Protip:** Use the dot (.) key to open your code in github.dev web-based editor when browsing github!_
+
+# Configure the service
+Open your cloudno.de applications web URL and enter the configured `SECRET` to gain access to the **GSW Control Panel**.
