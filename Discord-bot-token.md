@@ -10,7 +10,7 @@ You need a discord account to acquire one.
 1. go to _Application > Settings > Bot_
 1. under Privileged Gateway Intents check message content intent
 1. under _Application > Settings > OAUTH2 > URL generator_ check bot from scopes, then create bot invite link with the following permissions: **Read Messages / View Channels, Send Messages, Embed Links, Read Message History, Add Reactions** (85056)
-1. copy the generated URL into your browser and open it to invite the bot to your servers (guilds)  
+1. copy and open the generated URL with your browser to invite the bot to your servers (guilds)  
 ![discord bot invite url](https://user-images.githubusercontent.com/14183614/167423190-9e9a39a1-86a2-42e9-b8ea-0b64fb01000a.png)
 
 # Environmental variables
