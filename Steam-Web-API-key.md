@@ -1,7 +1,7 @@
 # How to get it
-You need a steam account to acquire one.
+You need a steam account to acquire one.  
 Go to https://steamcommunity.com/dev/apikey to request or revoke your key.  
-![steam dev apikey](https://user-images.githubusercontent.com/14183614/167426926-69ecf0a5-a122-4533-b58e-2214919c46dd.png)
+![steam dev apikey](https://user-images.githubusercontent.com/14183614/167518217-9bfb115c-b8ab-4b8d-a11e-e861abde4494.png)
 
 # Environmental variables
 Set your key as the value of the `STEAM_WEB_API_KEY` env var to enable steam API features.
