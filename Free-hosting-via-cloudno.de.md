@@ -35,6 +35,8 @@ Refer to the wiki on how to get tokens for:
    ![secrets - actions](https://user-images.githubusercontent.com/14183614/163845816-4eab4923-4b64-4687-ae2d-9df5986ae4d6.png)  
    ![new secret](https://user-images.githubusercontent.com/14183614/163845971-db814b3c-141a-4df6-8838-7bebbb9dcc70.png)
 
+_**Protip!** You can use the `CLOUDNODE_REPO_URL` with your favorite git client to push changes to the cloud directly._
+
 # Deploying the service
 ## Manually
 1. go to the forked repo on github: _Actions > Workflows_ and select _☁️ Deploy to the cloud_
