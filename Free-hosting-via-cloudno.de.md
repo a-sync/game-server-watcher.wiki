@@ -31,11 +31,11 @@ Refer to the wiki on how to get tokens for:
 1. copy _HTTPS Clone URL_ from details
 1. go to _[Account settings](https://cloudno.de/account#admin) > API Tokens_ and save your token
 1. add username and token as authentication to the URL like this: `https://username:secrettoken@git.cloudno.de/git/username/xyz`
-1. go to the forked repo on github: _Settings > Secrets > Actions_ and create `CLOUDNODE_REPO_URL` secret with the full URL
+1. go to the forked repo on github: _Settings > Secrets > Actions_ and create `CLOUD_REPO_URL` secret with the full URL
    ![secrets - actions](https://user-images.githubusercontent.com/14183614/163845816-4eab4923-4b64-4687-ae2d-9df5986ae4d6.png)  
    ![new secret](https://user-images.githubusercontent.com/14183614/163845971-db814b3c-141a-4df6-8838-7bebbb9dcc70.png)
 
-_**Protip!** You can use the `CLOUDNODE_REPO_URL` with your favorite git client to push changes to the cloud directly._
+_**Protip!** You can use the `CLOUD_REPO_URL` with your favorite git client to push changes to the cloud directly._
 
 # Deploying the service
 ## Manually
