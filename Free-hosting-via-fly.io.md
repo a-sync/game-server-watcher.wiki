@@ -1,7 +1,7 @@
 You can fork (copy) this repo on github, and automatically deploy updates or other changes as a cloud service.  
 
-# Setup
-## Create and setup github repo
+# Create accounts
+## Create github repo
 1. click the [fork button](https://github.com/a-sync/game-server-watcher/fork) to create your own copy of game-server-watcher  
    ![fork button](https://user-images.githubusercontent.com/14183614/163845110-51830bd1-2ff7-4b21-b2d4-2fe6097268cc.png)
 1. go to the repo _Settings > Actions > General_: allow all actions (if no confirmation comes up, disable then re-enable all actions)  
@@ -13,6 +13,7 @@ You can fork (copy) this repo on github, and automatically deploy updates or oth
 1. go to _Accounts > [Access Tokens](https://fly.io/user/personal_access_tokens)_ and create a new fly API token  
    ![create token](https://user-images.githubusercontent.com/14183614/221404415-9db394ca-61f3-48be-aac4-d81a0c1474ce.png)
 
+# Setup service
 ## Create required secrets on github
 1. go to the forked repo on github: _Settings > Secrets > Actions_
 1. create a new secret named `FLY_API_TOKEN`, with the value of the fly API token previously generated  
