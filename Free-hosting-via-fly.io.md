@@ -10,6 +10,7 @@ You can fork (copy) this repo on github, and automatically deploy updates or oth
 ## Create your free fly.io account
 1. register an account at https://fly.io/app/sign-up  
    ![fly sign up](https://user-images.githubusercontent.com/14183614/221404150-74905467-82d5-4b9c-b4b4-c324cc3cfce3.png)
+1. add a payment method to [your personal organization](https://fly.io/dashboard/personal/billing) to enable app deployments
 1. go to _Accounts > [Access Tokens](https://fly.io/user/personal_access_tokens)_ and create a new fly API token  
    ![create token](https://user-images.githubusercontent.com/14183614/221404415-9db394ca-61f3-48be-aac4-d81a0c1474ce.png)
 
