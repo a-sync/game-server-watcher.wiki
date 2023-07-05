@@ -1,4 +1,4 @@
-You can fork (copy) this repo on github, and automatically deploy updates or other changes as a cloud service.  
+After you've set up your free accounts on both GitHub and fly.io, launching this app becomes straightforward. You just create your personal copy (fork) of the app on GitHub, and then use GitHub Actions to handle the initial setup and deployment of your app right from GitHub. From then on, all your future updates or adjustments will be deployed automatically.
 
 # Create accounts
 ## Create github repo
