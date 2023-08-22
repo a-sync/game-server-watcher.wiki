@@ -1,5 +1,5 @@
 # How to get it
-You can follow the official documentation here: https://slack.dev/bolt-js/tutorial/getting-started#create-an-app  
+You can find the official documentation here: https://slack.dev/bolt-js/tutorial/getting-started#create-an-app  
 
 ---
 
