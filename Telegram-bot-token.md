@@ -1,5 +1,4 @@
 # How to get it
-You need a telegram account to acquire one.
 1. talk to [@BotFather](https://telegram.me/BotFather)
 1. use `/newbot` and follow the instructions
 1. at the end of the process you should see the token  
