@@ -1,6 +1,4 @@
 # How to get it
-You need a discord account to acquire one.
-
 1. create an app on the developer portal https://discord.com/developers/applications
 1. go to _Application > Settings > Bot_ and create the bot for your application
 1. under the bots name you should see a token or an option to reset the token  
