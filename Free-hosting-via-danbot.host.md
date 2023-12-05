@@ -1,0 +1,1 @@
+`TODO: join discord, link account, start nodejs server, panel etc.`
