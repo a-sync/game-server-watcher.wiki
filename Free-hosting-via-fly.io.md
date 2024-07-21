@@ -1,4 +1,4 @@
-After you've set up your free accounts on both GitHub and fly.io, launching this app becomes straightforward. You just create your personal copy (fork) of the app on GitHub, and then use GitHub Actions to handle the initial setup and deployment of your app right from GitHub. From then on, all your future updates or adjustments will be deployed automatically.
+After you've set up your free accounts on both GitHub and Fly.io, launching this app becomes straightforward. You just create your personal copy (fork) of the app on GitHub, and then use GitHub Actions to handle the initial setup and deployment of your app right from GitHub. From then on, all your future updates or adjustments will be deployed automatically.
 
 # Create accounts
 ## Create GitHub repo
@@ -7,7 +7,7 @@ After you've set up your free accounts on both GitHub and fly.io, launching this
 1. go to the repo _Settings > Actions > General_: allow all actions (if no confirmation comes up, disable then re-enable all actions)  
    ![allow actions](https://user-images.githubusercontent.com/14183614/163846104-ef75f8ac-285a-4971-b70c-c173954df160.png)
 
-## Create your free fly.io account
+## Create your free Fly.io account
 1. register an account at https://fly.io/app/sign-up  
    ![fly sign up](https://user-images.githubusercontent.com/14183614/221404150-74905467-82d5-4b9c-b4b4-c324cc3cfce3.png)
 1. add a payment method to [your personal organization](https://fly.io/dashboard/personal/billing) to enable app deployments
@@ -49,7 +49,7 @@ After you've set up your free accounts on both GitHub and fly.io, launching this
 ![run workflow](https://user-images.githubusercontent.com/14183614/167429909-21060f7c-2570-421e-affb-583719360f24.png)
 
 ## Continuous deployment
-Pushing commits to GitHub on the `master` branch will trigger GitHub actions to push your files to fly.io and restart the service.  
+Pushing commits to GitHub on the `master` branch will trigger GitHub actions to push your files to Fly.io and restart the service.  
 ![GitHub action pending](https://user-images.githubusercontent.com/14183614/163845719-43e318dc-4640-493f-944f-0cd5523c81bf.png)
 
 _**Protip:** Use the dot (.) key to open your code in github.dev web-based editor when browsing GitHub!_
