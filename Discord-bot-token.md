@@ -7,7 +7,7 @@
 # Inviting the bot and giving permissions
 1. go to _Application > Settings > Bot_
 1. under Privileged Gateway Intents check message content intent
-1. under _Application > Settings > OAUTH2 > URL generator_ check bot from scopes, then create bot invite link with the following permissions: **Read Messages / View Channels, Send Messages, Embed Links, Read Message History, Add Reactions** (85056)
+1. under _Application > Settings > OAUTH2 > URL generator_ check bot from scopes, then create bot invite link with the following permissions: **View Channels, Send Messages, Embed Links, Read Message History, Add Reactions** (85056)
 1. copy and open the generated URL with your browser to invite the bot to your servers (guilds)  
 ![discord bot invite url](https://github.com/user-attachments/assets/c6004898-b43a-4fe3-b312-581556adf4f8)
 
